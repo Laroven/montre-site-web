@@ -1,0 +1,1012 @@
+{
+ "root": "Montre",
+ "source_file": "montre_ORIGINAL_ne_pas_modifier.blend",
+ "slots": {
+  "Slot_Aiguilles": {
+   "variants": [
+    "Aiguilles_Sport",
+    "Aiguilles_Squelette"
+   ],
+   "default": "Aiguilles_Squelette"
+  },
+  "Slot_Bracelet": {
+   "variants": [
+    "Bracelet_Caoutchouc",
+    "Bracelet_Metal_Chevrons",
+    "Bracelet_Textile"
+   ],
+   "default": "Bracelet_Metal_Chevrons"
+  },
+  "Slot_Cadran": {
+   "variants": [
+    "Cadran_Alveoles",
+    "Cadran_Chrono",
+    "Cadran_Squelette"
+   ],
+   "default": "Cadran_Squelette"
+  },
+  "Slot_Lunette": {
+   "variants": [
+    "Lunette_Facettee",
+    "Lunette_Graduee",
+    "Lunette_Lisse"
+   ],
+   "default": "Lunette_Facettee"
+  },
+  "Slot_Options_Boitier": {
+   "variants": [
+    "Option_Poussoirs_Chrono",
+    "Option_Sans_Poussoirs"
+   ],
+   "default": "Option_Sans_Poussoirs"
+  },
+  "Slot_Rehaut": {
+   "variants": [
+    "Emplacement_Logo"
+   ],
+   "default": "Emplacement_Logo"
+  },
+  "Slot_Boitier": {
+   "variants": [],
+   "default": null,
+   "fixed": true
+  }
+ },
+ "meshes": {
+  "Aiguille_Sport_Heures": {
+   "parent": "Aiguilles_Sport",
+   "materials": [
+    "M_Vis_Bleuies",
+    "M_Lume_Bleu"
+   ],
+   "roles": {
+    "0": "aiguilles",
+    "1": "lume"
+   },
+   "tris": 196,
+   "default_visible": false
+  },
+  "Aiguille_Sport_Minutes": {
+   "parent": "Aiguilles_Sport",
+   "materials": [
+    "M_Vis_Bleuies",
+    "M_Lume_Bleu"
+   ],
+   "roles": {
+    "0": "aiguilles",
+    "1": "lume"
+   },
+   "tris": 196,
+   "default_visible": false
+  },
+  "Aiguille_Sport_Secondes": {
+   "parent": "Aiguilles_Sport",
+   "materials": [
+    "M_Accent_Bleu",
+    "M_Lume_Bleu",
+    "M_Vis_Bleuies"
+   ],
+   "roles": {
+    "0": "accent",
+    "1": "lume",
+    "2": "aiguilles"
+   },
+   "tris": 588,
+   "default_visible": false
+  },
+  "Aiguille_Squelette_Heures": {
+   "parent": "Aiguilles_Squelette",
+   "materials": [
+    "M_Vis_Bleuies",
+    "M_Lume_Bleu"
+   ],
+   "roles": {
+    "0": "aiguilles",
+    "1": "lume"
+   },
+   "tris": 524,
+   "default_visible": true
+  },
+  "Aiguille_Squelette_Minutes": {
+   "parent": "Aiguilles_Squelette",
+   "materials": [
+    "M_Vis_Bleuies",
+    "M_Lume_Bleu"
+   ],
+   "roles": {
+    "0": "aiguilles",
+    "1": "lume"
+   },
+   "tris": 524,
+   "default_visible": true
+  },
+  "Aiguille_Squelette_Secondes": {
+   "parent": "Aiguilles_Squelette",
+   "materials": [
+    "M_Accent_Bleu",
+    "M_Lume_Bleu",
+    "M_Vis_Bleuies"
+   ],
+   "roles": {
+    "0": "accent",
+    "1": "lume",
+    "2": "aiguilles"
+   },
+   "tris": 664,
+   "default_visible": true
+  },
+  "Boitier_Anneau_Accent": {
+   "parent": "Slot_Boitier",
+   "materials": [
+    "M_Accent_Bleu"
+   ],
+   "roles": {
+    "0": "accent"
+   },
+   "tris": 1536,
+   "default_visible": true
+  },
+  "Boitier_Carrure": {
+   "parent": "Slot_Boitier",
+   "materials": [
+    "M_Titane_Bleu",
+    "M_Titane_Bleu",
+    "M_PVD_Bleu",
+    "M_PVD_Bleu"
+   ],
+   "roles": {
+    "0": "boitier",
+    "1": "poli",
+    "2": "cornes",
+    "3": "poli"
+   },
+   "tris": 9824,
+   "default_visible": true
+  },
+  "Boitier_Couronne": {
+   "parent": "Slot_Boitier",
+   "materials": [
+    "M_Acier_Poli"
+   ],
+   "roles": {
+    "0": "poli"
+   },
+   "tris": 5280,
+   "default_visible": true
+  },
+  "Boitier_Couronne_Bague": {
+   "parent": "Slot_Boitier",
+   "materials": [
+    "M_Accent_Bleu"
+   ],
+   "roles": {
+    "0": "accent"
+   },
+   "tris": 768,
+   "default_visible": true
+  },
+  "Boitier_Couronne_Embleme": {
+   "parent": "Slot_Boitier",
+   "materials": [
+    "M_Acier_Poli"
+   ],
+   "roles": {
+    "0": "poli"
+   },
+   "tris": 68,
+   "default_visible": true
+  },
+  "Boitier_Fond": {
+   "parent": "Slot_Boitier",
+   "materials": [
+    "M_Titane_Bleu"
+   ],
+   "roles": {
+    "0": "boitier"
+   },
+   "tris": 4160,
+   "default_visible": true
+  },
+  "Fond_Gravure": {
+   "parent": "Slot_Boitier",
+   "materials": [
+    "M_Impression_Blanc"
+   ],
+   "roles": {
+    "0": "gravure"
+   },
+   "tris": 3434,
+   "default_visible": true
+  },
+  "Fond_Gravure_Perso": {
+   "parent": "Slot_Boitier",
+   "materials": [
+    "M_Impression_Blanc"
+   ],
+   "roles": {
+    "0": "gravure"
+   },
+   "tris": 2784,
+   "default_visible": true
+  },
+  "Fond_Saphir": {
+   "parent": "Slot_Boitier",
+   "materials": [
+    "M_Verre_Bleute"
+   ],
+   "roles": {
+    "0": "verre"
+   },
+   "tris": 512,
+   "default_visible": true
+  },
+  "Fond_Vis": {
+   "parent": "Slot_Boitier",
+   "materials": [
+    "M_Acier_Poli",
+    "M_Gravure"
+   ],
+   "roles": {
+    "0": "poli"
+   },
+   "tris": 1272,
+   "default_visible": true
+  },
+  "Masse_Oscillante": {
+   "parent": "Slot_Boitier",
+   "materials": [
+    "M_Ponts_Rhodies",
+    "M_Vis_Bleuies",
+    "M_Acier_Poli",
+    "M_Rubis"
+   ],
+   "roles": {
+    "0": "ponts",
+    "1": "rouages",
+    "2": "poli"
+   },
+   "tris": 3252,
+   "default_visible": true
+  },
+  "Mouvement_Balancier_Arriere": {
+   "parent": "Slot_Boitier",
+   "materials": [
+    "M_Vis_Bleuies",
+    "M_Acier_Poli"
+   ],
+   "roles": {
+    "0": "rouages"
+   },
+   "tris": 3860,
+   "default_visible": true
+  },
+  "Mouvement_Platine_Arriere": {
+   "parent": "Slot_Boitier",
+   "materials": [
+    "M_Mouvement"
+   ],
+   "roles": {
+    "0": "platine"
+   },
+   "tris": 512,
+   "default_visible": true
+  },
+  "Mouvement_Pont_Arriere": {
+   "parent": "Slot_Boitier",
+   "materials": [
+    "M_Ponts_Rhodies",
+    "M_Vis_Bleuies",
+    "M_Rubis",
+    "M_Vis_Bleuies",
+    "M_Gravure"
+   ],
+   "roles": {
+    "0": "ponts",
+    "1": "rouages"
+   },
+   "tris": 4816,
+   "default_visible": true
+  },
+  "Verre_Saphir": {
+   "parent": "Slot_Boitier",
+   "materials": [
+    "M_Verre_Bleute"
+   ],
+   "roles": {
+    "0": "verre"
+   },
+   "tris": 768,
+   "default_visible": true
+  },
+  "Bracelet_Caoutchouc_Boucle": {
+   "parent": "Bracelet_Caoutchouc",
+   "materials": [
+    "M_Titane_Bleu",
+    "M_Titane_Bleu"
+   ],
+   "roles": {
+    "0": "boitier",
+    "1": "poli"
+   },
+   "tris": 1688,
+   "default_visible": false
+  },
+  "Bracelet_Caoutchouc_Court": {
+   "parent": "Bracelet_Caoutchouc",
+   "materials": [
+    "M_Tissu_Kaki"
+   ],
+   "roles": {
+    "0": "bracelet"
+   },
+   "tris": 4516,
+   "default_visible": false
+  },
+  "Bracelet_Caoutchouc_Embouts": {
+   "parent": "Bracelet_Caoutchouc",
+   "materials": [
+    "M_Titane_Bleu",
+    "M_Titane_Bleu"
+   ],
+   "roles": {
+    "0": "boitier",
+    "1": "poli"
+   },
+   "tris": 852,
+   "default_visible": false
+  },
+  "Bracelet_Caoutchouc_Long": {
+   "parent": "Bracelet_Caoutchouc",
+   "materials": [
+    "M_Tissu_Kaki",
+    "M_Cuir_Cognac"
+   ],
+   "roles": {
+    "0": "bracelet",
+    "1": "doublure"
+   },
+   "tris": 7584,
+   "default_visible": false
+  },
+  "Bracelet_Caoutchouc_Passant": {
+   "parent": "Bracelet_Caoutchouc",
+   "materials": [
+    "M_Tissu_Kaki"
+   ],
+   "roles": {
+    "0": "bracelet"
+   },
+   "tris": 384,
+   "default_visible": false
+  },
+  "Bracelet_Metal_Chevrons_Embouts": {
+   "parent": "Bracelet_Metal_Chevrons",
+   "materials": [
+    "M_PVD_Bleu",
+    "M_PVD_Bleu"
+   ],
+   "roles": {
+    "0": "bracelet_metal",
+    "1": "poli"
+   },
+   "tris": 1630,
+   "default_visible": true
+  },
+  "Bracelet_Metal_Chevrons_Maillons": {
+   "parent": "Bracelet_Metal_Chevrons",
+   "materials": [
+    "M_PVD_Bleu",
+    "M_PVD_Bleu"
+   ],
+   "roles": {
+    "0": "bracelet_metal",
+    "1": "poli"
+   },
+   "tris": 1200,
+   "default_visible": true
+  },
+  "Bracelet_Textile_Boucle": {
+   "parent": "Bracelet_Textile",
+   "materials": [
+    "M_Titane_Bleu",
+    "M_Titane_Bleu"
+   ],
+   "roles": {
+    "0": "boitier",
+    "1": "poli"
+   },
+   "tris": 1688,
+   "default_visible": false
+  },
+  "Bracelet_Textile_Court": {
+   "parent": "Bracelet_Textile",
+   "materials": [
+    "M_Tissu_Kaki",
+    "M_Cuir_Cognac"
+   ],
+   "roles": {
+    "0": "bracelet",
+    "1": "doublure"
+   },
+   "tris": 2708,
+   "default_visible": false
+  },
+  "Bracelet_Textile_Coutures": {
+   "parent": "Bracelet_Textile",
+   "materials": [
+    "M_Couture_Blanc"
+   ],
+   "roles": {
+    "0": "couture"
+   },
+   "tris": 1056,
+   "default_visible": false
+  },
+  "Bracelet_Textile_Embouts": {
+   "parent": "Bracelet_Textile",
+   "materials": [
+    "M_Titane_Bleu",
+    "M_Titane_Bleu"
+   ],
+   "roles": {
+    "0": "boitier",
+    "1": "poli"
+   },
+   "tris": 852,
+   "default_visible": false
+  },
+  "Bracelet_Textile_Long": {
+   "parent": "Bracelet_Textile",
+   "materials": [
+    "M_Tissu_Kaki",
+    "M_Cuir_Cognac",
+    null
+   ],
+   "roles": {
+    "0": "bracelet",
+    "1": "doublure"
+   },
+   "tris": 4848,
+   "default_visible": false
+  },
+  "Bracelet_Textile_Passant": {
+   "parent": "Bracelet_Textile",
+   "materials": [
+    "M_Tissu_Kaki"
+   ],
+   "roles": {
+    "0": "bracelet"
+   },
+   "tris": 384,
+   "default_visible": false
+  },
+  "Cadran_Alveoles_Date": {
+   "parent": "Cadran_Alveoles",
+   "materials": [
+    "M_Vis_Bleuies",
+    "M_Impression_Blanc",
+    "M_Impression_Noir"
+   ],
+   "roles": {
+    "0": "index"
+   },
+   "tris": 816,
+   "default_visible": false
+  },
+  "Cadran_Alveoles_Filet": {
+   "parent": "Cadran_Alveoles",
+   "materials": [
+    "M_Vis_Bleuies"
+   ],
+   "roles": {
+    "0": "index"
+   },
+   "tris": 1280,
+   "default_visible": false
+  },
+  "Cadran_Alveoles_Fond": {
+   "parent": "Cadran_Alveoles",
+   "materials": [
+    "M_Cadran_Bleu"
+   ],
+   "roles": {
+    "0": "cadran"
+   },
+   "tris": 10216,
+   "default_visible": false
+  },
+  "Cadran_Alveoles_Index": {
+   "parent": "Cadran_Alveoles",
+   "materials": [
+    "M_Vis_Bleuies",
+    "M_Lume_Bleu"
+   ],
+   "roles": {
+    "0": "index",
+    "1": "lume"
+   },
+   "tris": 288,
+   "default_visible": false
+  },
+  "Cadran_Alveoles_Inscriptions": {
+   "parent": "Cadran_Alveoles",
+   "materials": [
+    "M_Impression_Blanc"
+   ],
+   "roles": {
+    "0": "impression"
+   },
+   "tris": 2590,
+   "default_visible": false
+  },
+  "Cadran_Chrono_Compteurs": {
+   "parent": "Cadran_Chrono",
+   "materials": [
+    "M_Sous_Cadran_Bleu",
+    "M_Vis_Bleuies"
+   ],
+   "roles": {
+    "0": "sous_cadran",
+    "1": "index"
+   },
+   "tris": 9408,
+   "default_visible": false
+  },
+  "Cadran_Chrono_Fond": {
+   "parent": "Cadran_Chrono",
+   "materials": [
+    "M_Cadran_Bleu"
+   ],
+   "roles": {
+    "0": "cadran"
+   },
+   "tris": 640,
+   "default_visible": false
+  },
+  "Cadran_Chrono_Graduations": {
+   "parent": "Cadran_Chrono",
+   "materials": [
+    "M_Impression_Blanc"
+   ],
+   "roles": {
+    "0": "impression"
+   },
+   "tris": 10390,
+   "default_visible": false
+  },
+  "Cadran_Chrono_Index": {
+   "parent": "Cadran_Chrono",
+   "materials": [
+    "M_Vis_Bleuies",
+    "M_Lume_Bleu"
+   ],
+   "roles": {
+    "0": "index",
+    "1": "lume"
+   },
+   "tris": 264,
+   "default_visible": false
+  },
+  "Chrono_Aiguille_Compteur_D": {
+   "parent": "Cadran_Chrono",
+   "materials": [
+    "M_Accent_Bleu"
+   ],
+   "roles": {
+    "0": "accent"
+   },
+   "tris": 114,
+   "default_visible": false
+  },
+  "Chrono_Aiguille_Compteur_G": {
+   "parent": "Cadran_Chrono",
+   "materials": [
+    "M_Accent_Bleu"
+   ],
+   "roles": {
+    "0": "accent"
+   },
+   "tris": 114,
+   "default_visible": false
+  },
+  "Squelette_Anneau": {
+   "parent": "Cadran_Squelette",
+   "materials": [
+    "M_Cadran_Bleu"
+   ],
+   "roles": {
+    "0": "cadran"
+   },
+   "tris": 1280,
+   "default_visible": true
+  },
+  "Squelette_Barillet": {
+   "parent": "Cadran_Squelette",
+   "materials": [
+    "M_Vis_Bleuies",
+    "M_Acier_Poli"
+   ],
+   "roles": {
+    "0": "rouages"
+   },
+   "tris": 6040,
+   "default_visible": true
+  },
+  "Squelette_Barillet_Couvercle": {
+   "parent": "Cadran_Squelette",
+   "materials": [
+    "M_Vis_Bleuies",
+    null
+   ],
+   "roles": {
+    "0": "rouages"
+   },
+   "tris": 1572,
+   "default_visible": true
+  },
+  "Squelette_Cliquet": {
+   "parent": "Cadran_Squelette",
+   "materials": [
+    "M_Acier_Poli"
+   ],
+   "roles": {},
+   "tris": 252,
+   "default_visible": true
+  },
+  "Squelette_Index": {
+   "parent": "Cadran_Squelette",
+   "materials": [
+    "M_Vis_Bleuies",
+    "M_Lume_Bleu"
+   ],
+   "roles": {
+    "0": "index",
+    "1": "lume"
+   },
+   "tris": 312,
+   "default_visible": true
+  },
+  "Squelette_Platine": {
+   "parent": "Cadran_Squelette",
+   "materials": [
+    "M_Mouvement",
+    null
+   ],
+   "roles": {
+    "0": "platine"
+   },
+   "tris": 5490,
+   "default_visible": true
+  },
+  "Squelette_Pont_Minuterie": {
+   "parent": "Cadran_Squelette",
+   "materials": [
+    "M_Ponts_Rhodies",
+    "M_Acier_Poli",
+    null
+   ],
+   "roles": {
+    "0": "ponts",
+    "1": "poli"
+   },
+   "tris": 1476,
+   "default_visible": true
+  },
+  "Squelette_Ponts": {
+   "parent": "Cadran_Squelette",
+   "materials": [
+    "M_Ponts_Rhodies",
+    "M_Acier_Poli",
+    null
+   ],
+   "roles": {
+    "0": "ponts",
+    "1": "poli"
+   },
+   "tris": 3120,
+   "default_visible": true
+  },
+  "Squelette_Remontoir": {
+   "parent": "Cadran_Squelette",
+   "materials": [
+    "M_Acier_Poli",
+    "M_Acier_Brosse"
+   ],
+   "roles": {},
+   "tris": 3128,
+   "default_visible": true
+  },
+  "Squelette_Remontoir_Vis": {
+   "parent": "Cadran_Squelette",
+   "materials": [
+    "M_Vis_Bleuies",
+    "M_Vis_Bleuies",
+    "M_Rubis",
+    "M_Fente"
+   ],
+   "roles": {
+    "0": "vis",
+    "1": "rouages"
+   },
+   "tris": 2180,
+   "default_visible": true
+  },
+  "Squelette_Rochet": {
+   "parent": "Cadran_Squelette",
+   "materials": [
+    "M_Acier_Brosse"
+   ],
+   "roles": {},
+   "tris": 476,
+   "default_visible": true
+  },
+  "Squelette_Roue_Centre": {
+   "parent": "Cadran_Squelette",
+   "materials": [
+    "M_Vis_Bleuies",
+    "M_Acier_Poli"
+   ],
+   "roles": {
+    "0": "rouages"
+   },
+   "tris": 2736,
+   "default_visible": true
+  },
+  "Squelette_Roue_Couronne": {
+   "parent": "Cadran_Squelette",
+   "materials": [
+    "M_Acier_Brosse"
+   ],
+   "roles": {},
+   "tris": 476,
+   "default_visible": true
+  },
+  "Squelette_Roue_Fixe": {
+   "parent": "Cadran_Squelette",
+   "materials": [
+    "M_Vis_Bleuies"
+   ],
+   "roles": {
+    "0": "rouages"
+   },
+   "tris": 2560,
+   "default_visible": true
+  },
+  "Squelette_Roue_Heures": {
+   "parent": "Cadran_Squelette",
+   "materials": [
+    "M_Vis_Bleuies"
+   ],
+   "roles": {
+    "0": "rouages"
+   },
+   "tris": 2484,
+   "default_visible": true
+  },
+  "Squelette_Roue_Minuterie": {
+   "parent": "Cadran_Squelette",
+   "materials": [
+    "M_Vis_Bleuies",
+    "M_Acier_Poli"
+   ],
+   "roles": {
+    "0": "rouages"
+   },
+   "tris": 2416,
+   "default_visible": true
+  },
+  "Squelette_Roue_Moyenne": {
+   "parent": "Cadran_Squelette",
+   "materials": [
+    "M_Vis_Bleuies",
+    "M_Acier_Poli"
+   ],
+   "roles": {
+    "0": "rouages"
+   },
+   "tris": 3100,
+   "default_visible": true
+  },
+  "Squelette_Roue_Renvoi": {
+   "parent": "Cadran_Squelette",
+   "materials": [
+    "M_Vis_Bleuies",
+    "M_Acier_Poli"
+   ],
+   "roles": {
+    "0": "rouages"
+   },
+   "tris": 2588,
+   "default_visible": true
+  },
+  "Squelette_Tourbillon_Ancre": {
+   "parent": "Squelette_Tourbillon",
+   "materials": [
+    "M_Acier_Poli",
+    "M_Rubis"
+   ],
+   "roles": {},
+   "tris": 232,
+   "default_visible": true
+  },
+  "Squelette_Tourbillon_Balancier": {
+   "parent": "Squelette_Tourbillon",
+   "materials": [
+    "M_Vis_Bleuies",
+    "M_Vis_Bleuies",
+    "M_Acier_Poli",
+    "M_Rubis"
+   ],
+   "roles": {
+    "0": "rouages",
+    "1": "vis"
+   },
+   "tris": 2216,
+   "default_visible": true
+  },
+  "Squelette_Tourbillon_Cage": {
+   "parent": "Squelette_Tourbillon",
+   "materials": [
+    "M_Acier_Poli",
+    "M_Vis_Bleuies",
+    "M_Rubis",
+    "M_Vis_Bleuies",
+    "M_Fente"
+   ],
+   "roles": {
+    "0": "tourbillon",
+    "1": "vis",
+    "3": "rouages"
+   },
+   "tris": 5122,
+   "default_visible": true
+  },
+  "Squelette_Tourbillon_Echappement": {
+   "parent": "Squelette_Tourbillon",
+   "materials": [
+    "M_Acier_Poli"
+   ],
+   "roles": {},
+   "tris": 1520,
+   "default_visible": true
+  },
+  "Squelette_Tourbillon_Spiral": {
+   "parent": "Squelette_Tourbillon",
+   "materials": [
+    "M_Acier_Poli"
+   ],
+   "roles": {},
+   "tris": 2896,
+   "default_visible": true
+  },
+  "Squelette_Vis_Chatons": {
+   "parent": "Cadran_Squelette",
+   "materials": [
+    "M_Vis_Bleuies",
+    "M_Vis_Bleuies",
+    "M_Rubis",
+    "M_Fente"
+   ],
+   "roles": {
+    "0": "vis",
+    "1": "rouages"
+   },
+   "tris": 3484,
+   "default_visible": true
+  },
+  "Lunette_Facettee_Bague": {
+   "parent": "Lunette_Facettee",
+   "materials": [
+    "M_Ceramique_Bleu",
+    "M_Ceramique_Bleu"
+   ],
+   "roles": {
+    "0": "lunette",
+    "1": "poli"
+   },
+   "tris": 5560,
+   "default_visible": true
+  },
+  "Lunette_Graduee_Bague": {
+   "parent": "Lunette_Graduee",
+   "materials": [
+    "M_Ceramique_Bleu",
+    "M_Ceramique_Bleu"
+   ],
+   "roles": {
+    "0": "lunette",
+    "1": "poli"
+   },
+   "tris": 3456,
+   "default_visible": false
+  },
+  "Lunette_Graduee_Marquages": {
+   "parent": "Lunette_Graduee",
+   "materials": [
+    "M_Impression_Blanc",
+    "M_Lume_Bleu"
+   ],
+   "roles": {
+    "0": "impression",
+    "1": "lume"
+   },
+   "tris": 4044,
+   "default_visible": false
+  },
+  "Lunette_Lisse_Bague": {
+   "parent": "Lunette_Lisse",
+   "materials": [
+    "M_Ceramique_Bleu",
+    "M_Ceramique_Bleu"
+   ],
+   "roles": {
+    "0": "lunette",
+    "1": "poli"
+   },
+   "tris": 3456,
+   "default_visible": false
+  },
+  "Poussoirs_Chrono": {
+   "parent": "Option_Poussoirs_Chrono",
+   "materials": [
+    "M_Titane_Bleu",
+    "M_Accent_Bleu"
+   ],
+   "roles": {
+    "0": "boitier",
+    "1": "accent"
+   },
+   "tris": 48,
+   "default_visible": false
+  },
+  "Cadran_Rehaut": {
+   "parent": "Slot_Rehaut",
+   "materials": [
+    "M_Sous_Cadran_Bleu"
+   ],
+   "roles": {
+    "0": "rehaut"
+   },
+   "tris": 1536,
+   "default_visible": true
+  },
+  "Cadran_Rehaut_Graduations": {
+   "parent": "Slot_Rehaut",
+   "materials": [
+    "M_Impression_Blanc"
+   ],
+   "roles": {
+    "0": "impression"
+   },
+   "tris": 7988,
+   "default_visible": true
+  }
+ },
+ "animated": [
+  "Aiguille_Sport_Heures",
+  "Aiguille_Sport_Minutes",
+  "Aiguille_Sport_Secondes",
+  "Aiguille_Squelette_Heures",
+  "Aiguille_Squelette_Minutes",
+  "Aiguille_Squelette_Secondes",
+  "Masse_Oscillante",
+  "Mouvement_Balancier_Arriere",
+  "Chrono_Aiguille_Compteur_D",
+  "Chrono_Aiguille_Compteur_G",
+  "Squelette_Barillet",
+  "Squelette_Barillet_Couvercle",
+  "Squelette_Rochet",
+  "Squelette_Roue_Centre",
+  "Squelette_Roue_Couronne",
+  "Squelette_Roue_Fixe",
+  "Squelette_Roue_Heures",
+  "Squelette_Roue_Minuterie",
+  "Squelette_Roue_Moyenne",
+  "Squelette_Roue_Renvoi",
+  "Squelette_Tourbillon_Ancre",
+  "Squelette_Tourbillon_Balancier",
+  "Squelette_Tourbillon_Cage",
+  "Squelette_Tourbillon_Echappement",
+  "Squelette_Tourbillon_Spiral"
+ ]
+}

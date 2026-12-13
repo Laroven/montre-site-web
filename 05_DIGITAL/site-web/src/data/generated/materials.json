@@ -1,0 +1,2627 @@
+{
+ "M_Accent_Blanc": {
+  "family": "flat",
+  "color": [
+   0.9,
+   0.9,
+   0.9
+  ],
+  "metallic": 0.0,
+  "roughness": 0.35,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Accent_Bleu": {
+  "family": "flat",
+  "color": [
+   0.02,
+   0.25,
+   0.95
+  ],
+  "metallic": 0.0,
+  "roughness": 0.35,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 8,
+  "fake_user": true
+ },
+ "M_Accent_Jaune": {
+  "family": "flat",
+  "color": [
+   1.0,
+   0.72,
+   0.0
+  ],
+  "metallic": 0.0,
+  "roughness": 0.35,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Accent_Or": {
+  "family": "polished",
+  "color": [
+   1.0,
+   0.76,
+   0.33
+  ],
+  "metallic": 1.0,
+  "roughness": 0.12,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Accent_Orange": {
+  "family": "flat",
+  "color": [
+   1.0,
+   0.27,
+   0.02
+  ],
+  "metallic": 0.0,
+  "roughness": 0.35,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Accent_Rose": {
+  "family": "flat",
+  "color": [
+   0.95,
+   0.3,
+   0.5
+  ],
+  "metallic": 0.0,
+  "roughness": 0.35,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Accent_Vert": {
+  "family": "flat",
+  "color": [
+   0.25,
+   0.85,
+   0.08
+  ],
+  "metallic": 0.0,
+  "roughness": 0.35,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Accent_Violet": {
+  "family": "flat",
+  "color": [
+   0.35,
+   0.08,
+   0.7
+  ],
+  "metallic": 0.0,
+  "roughness": 0.35,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Acier_Brosse": {
+  "family": "brushed",
+  "color": [
+   0.75,
+   0.75,
+   0.77
+  ],
+  "metallic": 1.0,
+  "roughness": 0.3,
+  "coat": 0.0,
+  "anisotropy": 0.55,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 7,
+  "fake_user": true
+ },
+ "M_Acier_Poli": {
+  "family": "polished",
+  "color": [
+   0.82,
+   0.82,
+   0.84
+  ],
+  "metallic": 1.0,
+  "roughness": 0.06,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 40,
+  "fake_user": true
+ },
+ "M_Alcantara_Bleu": {
+  "family": "suede",
+  "color": [
+   0.02,
+   0.04,
+   0.12
+  ],
+  "metallic": 0.0,
+  "roughness": 0.95,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 1.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Alcantara_Gris": {
+  "family": "suede",
+  "color": [
+   0.12,
+   0.12,
+   0.12
+  ],
+  "metallic": 0.0,
+  "roughness": 0.95,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 1.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Bronze": {
+  "family": "bronze",
+  "color": [
+   0.55,
+   0.33,
+   0.14
+  ],
+  "metallic": 1.0,
+  "roughness": 0.36,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Cadran_Ardoise": {
+  "family": "sunray",
+  "color": [
+   0.1,
+   0.1,
+   0.11
+  ],
+  "metallic": 0.55,
+  "roughness": 0.3,
+  "coat": 0.0,
+  "anisotropy": 0.75,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Cadran_Aventurine": {
+  "family": "aventurine",
+  "color": [
+   0.008,
+   0.018,
+   0.09
+  ],
+  "metallic": 0.2,
+  "roughness": 0.35,
+  "coat": 0.8,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Cadran_Blanc": {
+  "family": "sunray",
+  "color": [
+   0.88,
+   0.87,
+   0.83
+  ],
+  "metallic": 0.0,
+  "roughness": 0.42,
+  "coat": 0.0,
+  "anisotropy": 0.75,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Cadran_Bleu": {
+  "family": "sunray",
+  "color": [
+   0.015,
+   0.05,
+   0.2
+  ],
+  "metallic": 0.55,
+  "roughness": 0.3,
+  "coat": 0.0,
+  "anisotropy": 0.75,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 6,
+  "fake_user": true
+ },
+ "M_Cadran_Bordeaux": {
+  "family": "sunray",
+  "color": [
+   0.12,
+   0.005,
+   0.02
+  ],
+  "metallic": 0.55,
+  "roughness": 0.3,
+  "coat": 0.0,
+  "anisotropy": 0.75,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Cadran_Chocolat": {
+  "family": "sunray",
+  "color": [
+   0.08,
+   0.035,
+   0.015
+  ],
+  "metallic": 0.55,
+  "roughness": 0.3,
+  "coat": 0.0,
+  "anisotropy": 0.75,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Cadran_Glacier": {
+  "family": "sunray",
+  "color": [
+   0.45,
+   0.6,
+   0.7
+  ],
+  "metallic": 0.2,
+  "roughness": 0.32,
+  "coat": 0.0,
+  "anisotropy": 0.75,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Cadran_Meteorite": {
+  "family": "meteorite",
+  "color": [
+   0.35,
+   0.35,
+   0.36
+  ],
+  "metallic": 0.9,
+  "roughness": 0.3,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Cadran_Nacre": {
+  "family": "nacre",
+  "color": [
+   0.85,
+   0.85,
+   0.88
+  ],
+  "metallic": 0.0,
+  "roughness": 0.18,
+  "coat": 1.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Cadran_Noir": {
+  "family": "sunray",
+  "color": [
+   0.012,
+   0.012,
+   0.014
+  ],
+  "metallic": 0.55,
+  "roughness": 0.3,
+  "coat": 0.0,
+  "anisotropy": 0.75,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Cadran_Olive": {
+  "family": "sunray",
+  "color": [
+   0.08,
+   0.09,
+   0.03
+  ],
+  "metallic": 0.55,
+  "roughness": 0.3,
+  "coat": 0.0,
+  "anisotropy": 0.75,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Cadran_Orange": {
+  "family": "sunray",
+  "color": [
+   0.85,
+   0.25,
+   0.02
+  ],
+  "metallic": 0.2,
+  "roughness": 0.3,
+  "coat": 0.0,
+  "anisotropy": 0.75,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Cadran_Petrole": {
+  "family": "sunray",
+  "color": [
+   0.008,
+   0.055,
+   0.075
+  ],
+  "metallic": 0.55,
+  "roughness": 0.3,
+  "coat": 0.0,
+  "anisotropy": 0.75,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Cadran_Saumon": {
+  "family": "sunray",
+  "color": [
+   0.62,
+   0.3,
+   0.2
+  ],
+  "metallic": 0.25,
+  "roughness": 0.3,
+  "coat": 0.0,
+  "anisotropy": 0.75,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Cadran_Turquoise": {
+  "family": "sunray",
+  "color": [
+   0.02,
+   0.25,
+   0.22
+  ],
+  "metallic": 0.3,
+  "roughness": 0.3,
+  "coat": 0.0,
+  "anisotropy": 0.75,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Cadran_Vert": {
+  "family": "sunray",
+  "color": [
+   0.02,
+   0.12,
+   0.06
+  ],
+  "metallic": 0.55,
+  "roughness": 0.3,
+  "coat": 0.0,
+  "anisotropy": 0.75,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Caoutchouc_Blanc": {
+  "family": "rubber",
+  "color": [
+   0.8,
+   0.8,
+   0.78
+  ],
+  "metallic": 0.0,
+  "roughness": 0.58,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.15,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Caoutchouc_Bordeaux": {
+  "family": "rubber",
+  "color": [
+   0.15,
+   0.01,
+   0.03
+  ],
+  "metallic": 0.0,
+  "roughness": 0.58,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.15,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Caoutchouc_Gris": {
+  "family": "rubber",
+  "color": [
+   0.22,
+   0.22,
+   0.21
+  ],
+  "metallic": 0.0,
+  "roughness": 0.58,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.15,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Caoutchouc_Jaune": {
+  "family": "rubber",
+  "color": [
+   0.9,
+   0.6,
+   0.02
+  ],
+  "metallic": 0.0,
+  "roughness": 0.58,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.15,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Caoutchouc_Kaki": {
+  "family": "rubber",
+  "color": [
+   0.12,
+   0.11,
+   0.05
+  ],
+  "metallic": 0.0,
+  "roughness": 0.58,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.15,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Caoutchouc_Marine": {
+  "family": "rubber",
+  "color": [
+   0.008,
+   0.015,
+   0.06
+  ],
+  "metallic": 0.0,
+  "roughness": 0.58,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.15,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Caoutchouc_Noir": {
+  "family": "rubber",
+  "color": [
+   0.012,
+   0.012,
+   0.013
+  ],
+  "metallic": 0.0,
+  "roughness": 0.58,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.15,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Caoutchouc_Orange": {
+  "family": "rubber",
+  "color": [
+   0.85,
+   0.22,
+   0.02
+  ],
+  "metallic": 0.0,
+  "roughness": 0.58,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.15,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Caoutchouc_Petrole": {
+  "family": "rubber",
+  "color": [
+   0.008,
+   0.06,
+   0.08
+  ],
+  "metallic": 0.0,
+  "roughness": 0.58,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.15,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Caoutchouc_Rouge": {
+  "family": "rubber",
+  "color": [
+   0.45,
+   0.02,
+   0.02
+  ],
+  "metallic": 0.0,
+  "roughness": 0.58,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.15,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Caoutchouc_Vert": {
+  "family": "rubber",
+  "color": [
+   0.02,
+   0.09,
+   0.04
+  ],
+  "metallic": 0.0,
+  "roughness": 0.58,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.15,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Carbone_Forge": {
+  "family": "forged_carbon",
+  "color": [
+   0.02,
+   0.02,
+   0.022
+  ],
+  "metallic": 0.0,
+  "roughness": 0.35,
+  "coat": 1.0,
+  "anisotropy": 0.4,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Ceramique_Blanc": {
+  "family": "ceramic",
+  "color": [
+   0.85,
+   0.85,
+   0.83
+  ],
+  "metallic": 0.0,
+  "roughness": 0.14,
+  "coat": 1.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Ceramique_Bleu": {
+  "family": "ceramic",
+  "color": [
+   0.01,
+   0.03,
+   0.12
+  ],
+  "metallic": 0.0,
+  "roughness": 0.14,
+  "coat": 1.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 7,
+  "fake_user": true
+ },
+ "M_Ceramique_Gris": {
+  "family": "ceramic",
+  "color": [
+   0.14,
+   0.14,
+   0.15
+  ],
+  "metallic": 0.0,
+  "roughness": 0.14,
+  "coat": 1.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Ceramique_Noir": {
+  "family": "ceramic",
+  "color": [
+   0.01,
+   0.01,
+   0.012
+  ],
+  "metallic": 0.0,
+  "roughness": 0.14,
+  "coat": 1.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 2,
+  "fake_user": true
+ },
+ "M_Ceramique_Noir_Mat": {
+  "family": "ceramic",
+  "color": [
+   0.015,
+   0.015,
+   0.017
+  ],
+  "metallic": 0.0,
+  "roughness": 0.45,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Ceramique_Rouge": {
+  "family": "ceramic",
+  "color": [
+   0.25,
+   0.012,
+   0.01
+  ],
+  "metallic": 0.0,
+  "roughness": 0.14,
+  "coat": 1.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Ceramique_Vert": {
+  "family": "ceramic",
+  "color": [
+   0.01,
+   0.08,
+   0.03
+  ],
+  "metallic": 0.0,
+  "roughness": 0.14,
+  "coat": 1.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Couture_Beige": {
+  "family": "thread",
+  "color": [
+   0.78,
+   0.68,
+   0.5
+  ],
+  "metallic": 0.0,
+  "roughness": 0.7,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 2,
+  "fake_user": true
+ },
+ "M_Couture_Blanc": {
+  "family": "thread",
+  "color": [
+   0.9,
+   0.9,
+   0.88
+  ],
+  "metallic": 0.0,
+  "roughness": 0.7,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 2,
+  "fake_user": true
+ },
+ "M_Couture_Bleu": {
+  "family": "thread",
+  "color": [
+   0.03,
+   0.2,
+   0.8
+  ],
+  "metallic": 0.0,
+  "roughness": 0.7,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Couture_Jaune": {
+  "family": "thread",
+  "color": [
+   0.95,
+   0.7,
+   0.02
+  ],
+  "metallic": 0.0,
+  "roughness": 0.7,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Couture_Noir": {
+  "family": "thread",
+  "color": [
+   0.03,
+   0.03,
+   0.03
+  ],
+  "metallic": 0.0,
+  "roughness": 0.7,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Couture_Orange": {
+  "family": "thread",
+  "color": [
+   1.0,
+   0.3,
+   0.02
+  ],
+  "metallic": 0.0,
+  "roughness": 0.7,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Couture_Rouge": {
+  "family": "thread",
+  "color": [
+   0.7,
+   0.03,
+   0.02
+  ],
+  "metallic": 0.0,
+  "roughness": 0.7,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Cuir_Cognac": {
+  "family": "leather",
+  "color": [
+   0.38,
+   0.15,
+   0.05
+  ],
+  "metallic": 0.0,
+  "roughness": 0.5,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 7,
+  "fake_user": true
+ },
+ "M_Cuir_Marron": {
+  "family": "leather",
+  "color": [
+   0.12,
+   0.05,
+   0.02
+  ],
+  "metallic": 0.0,
+  "roughness": 0.95,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.2,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Cuir_Noir": {
+  "family": "leather",
+  "color": [
+   0.02,
+   0.018,
+   0.016
+  ],
+  "metallic": 0.0,
+  "roughness": 0.95,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.2,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Doublure": {
+  "family": "rubber",
+  "color": [
+   0.03,
+   0.025,
+   0.022
+  ],
+  "metallic": 0.0,
+  "roughness": 0.6,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Fente": {
+  "family": "flat",
+  "color": [
+   0.8,
+   0.8,
+   0.8
+  ],
+  "metallic": 0.0,
+  "roughness": 0.4,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 4,
+  "fake_user": true
+ },
+ "M_Gravure": {
+  "family": "metal",
+  "color": [
+   0.25,
+   0.25,
+   0.25
+  ],
+  "metallic": 1.0,
+  "roughness": 0.55,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 3,
+  "fake_user": true
+ },
+ "M_Gunmetal": {
+  "family": "brushed",
+  "color": [
+   0.17,
+   0.17,
+   0.18
+  ],
+  "metallic": 1.0,
+  "roughness": 0.32,
+  "coat": 0.0,
+  "anisotropy": 0.55,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Impression_Blanc": {
+  "family": "print",
+  "color": [
+   0.92,
+   0.92,
+   0.9
+  ],
+  "metallic": 0.0,
+  "roughness": 0.4,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 11,
+  "fake_user": true
+ },
+ "M_Impression_Noir": {
+  "family": "print",
+  "color": [
+   0.02,
+   0.02,
+   0.02
+  ],
+  "metallic": 0.0,
+  "roughness": 0.4,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 2,
+  "fake_user": true
+ },
+ "M_Impression_Or": {
+  "family": "print",
+  "color": [
+   1.0,
+   0.76,
+   0.33
+  ],
+  "metallic": 1.0,
+  "roughness": 0.2,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Impression_Orange": {
+  "family": "print",
+  "color": [
+   1.0,
+   0.3,
+   0.02
+  ],
+  "metallic": 0.0,
+  "roughness": 0.4,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Impression_Rouge": {
+  "family": "print",
+  "color": [
+   0.75,
+   0.02,
+   0.02
+  ],
+  "metallic": 0.0,
+  "roughness": 0.4,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Laque_Rouge": {
+  "family": "flat",
+  "color": [
+   0.7,
+   0.03,
+   0.02
+  ],
+  "metallic": 0.0,
+  "roughness": 0.4,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 2,
+  "fake_user": true
+ },
+ "M_Lume_Blanc": {
+  "family": "lume",
+  "color": [
+   0.95,
+   0.95,
+   0.95
+  ],
+  "metallic": 0.0,
+  "roughness": 0.5,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.4,
+  "emission_color": [
+   0.8,
+   0.85,
+   0.9
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Lume_Bleu": {
+  "family": "lume",
+  "color": [
+   0.85,
+   0.9,
+   0.95
+  ],
+  "metallic": 0.0,
+  "roughness": 0.5,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.6,
+  "emission_color": [
+   0.3,
+   0.6,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 11,
+  "fake_user": true
+ },
+ "M_Lume_Orange": {
+  "family": "lume",
+  "color": [
+   1.0,
+   0.45,
+   0.1
+  ],
+  "metallic": 0.0,
+  "roughness": 0.5,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.6,
+  "emission_color": [
+   1.0,
+   0.4,
+   0.05
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Lume_Vintage": {
+  "family": "lume",
+  "color": [
+   0.85,
+   0.72,
+   0.48
+  ],
+  "metallic": 0.0,
+  "roughness": 0.5,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.3,
+  "emission_color": [
+   0.6,
+   0.55,
+   0.3
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Luminova": {
+  "family": "lume",
+  "color": [
+   0.88,
+   0.92,
+   0.82
+  ],
+  "metallic": 0.0,
+  "roughness": 0.5,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.6,
+  "emission_color": [
+   0.35,
+   0.9,
+   0.55
+  ],
+  "alpha": 1.0,
+  "users": 6,
+  "fake_user": true
+ },
+ "M_Mouvement": {
+  "family": "perlage",
+  "color": [
+   0.15,
+   0.15,
+   0.16
+  ],
+  "metallic": 1.0,
+  "roughness": 0.42,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 3,
+  "fake_user": true
+ },
+ "M_Or_Jaune": {
+  "family": "polished",
+  "color": [
+   1.0,
+   0.76,
+   0.33
+  ],
+  "metallic": 1.0,
+  "roughness": 0.08,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Or_Rose": {
+  "family": "polished",
+  "color": [
+   0.95,
+   0.6,
+   0.5
+  ],
+  "metallic": 1.0,
+  "roughness": 0.08,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Ponts_Dores": {
+  "family": "cotes_geneve",
+  "color": [
+   0.85,
+   0.62,
+   0.3
+  ],
+  "metallic": 1.0,
+  "roughness": 0.25,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Ponts_Noirs": {
+  "family": "cotes_geneve",
+  "color": [
+   0.02,
+   0.02,
+   0.022
+  ],
+  "metallic": 1.0,
+  "roughness": 0.3,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Ponts_Rhodies": {
+  "family": "cotes_geneve",
+  "color": [
+   0.75,
+   0.76,
+   0.78
+  ],
+  "metallic": 1.0,
+  "roughness": 0.25,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 5,
+  "fake_user": true
+ },
+ "M_Ponts_Ruthenium": {
+  "family": "cotes_geneve",
+  "color": [
+   0.07,
+   0.07,
+   0.08
+  ],
+  "metallic": 1.0,
+  "roughness": 0.25,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_PVD_Bleu": {
+  "family": "brushed",
+  "color": [
+   0.03,
+   0.08,
+   0.35
+  ],
+  "metallic": 1.0,
+  "roughness": 0.3,
+  "coat": 0.0,
+  "anisotropy": 0.55,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 7,
+  "fake_user": true
+ },
+ "M_PVD_Bronze": {
+  "family": "brushed",
+  "color": [
+   0.35,
+   0.2,
+   0.08
+  ],
+  "metallic": 1.0,
+  "roughness": 0.3,
+  "coat": 0.0,
+  "anisotropy": 0.55,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_PVD_Noir": {
+  "family": "brushed",
+  "color": [
+   0.04,
+   0.04,
+   0.045
+  ],
+  "metallic": 1.0,
+  "roughness": 0.3,
+  "coat": 0.0,
+  "anisotropy": 0.55,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_PVD_Noir_Poli": {
+  "family": "polished",
+  "color": [
+   0.03,
+   0.03,
+   0.033
+  ],
+  "metallic": 1.0,
+  "roughness": 0.08,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_PVD_Rouge": {
+  "family": "brushed",
+  "color": [
+   0.35,
+   0.02,
+   0.02
+  ],
+  "metallic": 1.0,
+  "roughness": 0.3,
+  "coat": 0.0,
+  "anisotropy": 0.55,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_PVD_Vert": {
+  "family": "brushed",
+  "color": [
+   0.03,
+   0.17,
+   0.07
+  ],
+  "metallic": 1.0,
+  "roughness": 0.3,
+  "coat": 0.0,
+  "anisotropy": 0.55,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Reflet_Softbox": {
+  "family": "studio",
+  "color": [
+   0.8,
+   0.8,
+   0.8
+  ],
+  "metallic": 0.0,
+  "roughness": 0.4,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   0,
+   0,
+   0
+  ],
+  "alpha": 1.0,
+  "users": 5,
+  "fake_user": true
+ },
+ "M_Rubis": {
+  "family": "flat",
+  "color": [
+   0.55,
+   0.0,
+   0.06
+  ],
+  "metallic": 0.0,
+  "roughness": 0.05,
+  "coat": 1.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 8,
+  "fake_user": true
+ },
+ "M_Sous_Cadran_Blanc": {
+  "family": "snailed",
+  "color": [
+   0.85,
+   0.85,
+   0.83
+  ],
+  "metallic": 0.0,
+  "roughness": 0.3,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Sous_Cadran_Bleu": {
+  "family": "snailed",
+  "color": [
+   0.01,
+   0.04,
+   0.16
+  ],
+  "metallic": 0.4,
+  "roughness": 0.28,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 3,
+  "fake_user": true
+ },
+ "M_Sous_Cadran_Gris": {
+  "family": "snailed",
+  "color": [
+   0.25,
+   0.25,
+   0.26
+  ],
+  "metallic": 0.5,
+  "roughness": 0.3,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Sous_Cadran_Noir": {
+  "family": "snailed",
+  "color": [
+   0.008,
+   0.008,
+   0.009
+  ],
+  "metallic": 0.2,
+  "roughness": 0.22,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Studio_Cyclo": {
+  "family": "studio",
+  "color": [
+   0.8,
+   0.8,
+   0.8
+  ],
+  "metallic": 0.0,
+  "roughness": 0.4,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.5,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 2,
+  "fake_user": true
+ },
+ "M_Studio_Fond": {
+  "family": "studio",
+  "color": [
+   0.8,
+   0.8,
+   0.8
+  ],
+  "metallic": 0.0,
+  "roughness": 0.4,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 2,
+  "fake_user": true
+ },
+ "M_Tissu_Carbone": {
+  "family": "carbon_weave",
+  "color": [
+   0.02,
+   0.02,
+   0.022
+  ],
+  "metallic": 0.0,
+  "roughness": 0.7,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.4,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Tissu_Gris": {
+  "family": "fabric",
+  "color": [
+   0.06,
+   0.06,
+   0.06
+  ],
+  "metallic": 0.0,
+  "roughness": 0.7,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.4,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 2,
+  "fake_user": true
+ },
+ "M_Tissu_Kaki": {
+  "family": "fabric",
+  "color": [
+   0.06,
+   0.055,
+   0.025
+  ],
+  "metallic": 0.0,
+  "roughness": 0.7,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.4,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 7,
+  "fake_user": true
+ },
+ "M_Tissu_Marine": {
+  "family": "fabric",
+  "color": [
+   0.006,
+   0.01,
+   0.03
+  ],
+  "metallic": 0.0,
+  "roughness": 0.7,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.4,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Tissu_Rouge": {
+  "family": "fabric",
+  "color": [
+   0.08,
+   0.005,
+   0.005
+  ],
+  "metallic": 0.0,
+  "roughness": 0.7,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.4,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Titane": {
+  "family": "brushed",
+  "color": [
+   0.56,
+   0.555,
+   0.54
+  ],
+  "metallic": 1.0,
+  "roughness": 0.34,
+  "coat": 0.0,
+  "anisotropy": 0.55,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Titane_Bleu": {
+  "family": "brushed",
+  "color": [
+   0.45,
+   0.45,
+   0.47
+  ],
+  "metallic": 1.0,
+  "roughness": 0.3,
+  "coat": 0.0,
+  "anisotropy": 0.55,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 180.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 13,
+  "fake_user": true
+ },
+ "M_Verre_Bleute": {
+  "family": "glass",
+  "color": [
+   0.82,
+   0.9,
+   1.0
+  ],
+  "metallic": 0.0,
+  "roughness": 0.4,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   0,
+   0,
+   0
+  ],
+  "alpha": 0.1,
+  "users": 3,
+  "fake_user": true
+ },
+ "M_Verre_Fume": {
+  "family": "glass",
+  "color": [
+   0.55,
+   0.55,
+   0.57
+  ],
+  "metallic": 0.0,
+  "roughness": 0.4,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   0,
+   0,
+   0
+  ],
+  "alpha": 0.1,
+  "users": 1,
+  "fake_user": true
+ },
+ "M_Verre_Saphir": {
+  "family": "glass",
+  "color": [
+   0.97,
+   0.985,
+   1.0
+  ],
+  "metallic": 0.0,
+  "roughness": 0.0,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   0,
+   0,
+   0
+  ],
+  "alpha": 0.1,
+  "users": 2,
+  "fake_user": true
+ },
+ "M_Vis_Bleuies": {
+  "family": "polished",
+  "color": [
+   0.02,
+   0.07,
+   0.45
+  ],
+  "metallic": 1.0,
+  "roughness": 0.12,
+  "coat": 0.0,
+  "anisotropy": 0.0,
+  "transmission": 0.0,
+  "ior": 1.5,
+  "sheen": 0.0,
+  "thin_film": 0.0,
+  "emission_strength": 0.0,
+  "emission_color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": 1.0,
+  "users": 33,
+  "fake_user": true
+ }
+}

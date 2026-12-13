@@ -1,0 +1,24 @@
+{
+ "blender": "5.3.1",
+ "objects_exported": 99,
+ "meshes": 76,
+ "tris_all_variants": 194292,
+ "tris_per_variant": {
+  "Aiguilles_Sport": 980,
+  "Aiguilles_Squelette": 1712,
+  "Bracelet_Caoutchouc": 15024,
+  "Bracelet_Metal_Chevrons": 2830,
+  "Bracelet_Textile": 11536,
+  "Cadran_Alveoles": 15190,
+  "Cadran_Chrono": 20930,
+  "Cadran_Squelette": 57156,
+  "Lunette_Facettee": 5560,
+  "Lunette_Graduee": 7500,
+  "Lunette_Lisse": 3456,
+  "Option_Poussoirs_Chrono": 48,
+  "Option_Sans_Poussoirs": 0,
+  "Emplacement_Logo": 0
+ },
+ "materials_in_library": 105,
+ "glb_bytes": 7718556
+}

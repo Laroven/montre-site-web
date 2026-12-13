@@ -1,0 +1,87 @@
+=====TEXT LISEZ-MOI_Montre 86 lines, use_module= False
+MONTRE SPORT CONFIGURABLE - structure du fichier
+================================================
+Design original sport-luxe : boîtier 42 mm, cornes intégrées facettées, lunette céramique ronde,
+bracelet intégré 24 mm. L'ancienne version classique est archivée dans la collection Montre_Classique
+(désactivée dans le View Layer).
+
+Hiérarchie (ce que Unity verra après export FBX) :
+  Montre
+   ├ Slot_Boitier          : Boitier_Carrure, Boitier_Anneau_Accent, Boitier_Fond, Boitier_Couronne(+_Bague), Verre_Saphir
+   ├ Slot_Options_Boitier  : Option_Poussoirs_Chrono | Option_Sans_Poussoirs
+   ├ Slot_Lunette          : Lunette_Lisse | Lunette_Graduee
+   ├ Slot_Rehaut           : Cadran_Rehaut, Cadran_Rehaut_Graduations, Emplacement_Logo
+   ├ Slot_Cadran           : Cadran_Alveoles | Cadran_Chrono | Cadran_Squelette
+   ├ Slot_Aiguilles        : Aiguilles_Sport | Aiguilles_Squelette
+   └ Slot_Bracelet         : Bracelet_Caoutchouc | Bracelet_Textile
+
+Pièces animables (origine au centre de rotation, rotation autour du Z local) :
+  Aiguille_*_Heures / _Minutes / _Secondes, Chrono_Aiguille_Compteur_G / _D,
+  Squelette_Roue_1, Squelette_Roue_2, Squelette_Balancier (oscillation).
+
+Personnalisation :
+  - forme  -> une seule variante active par Slot (Unity : SetActive)
+  - couleur/matière -> échange de matériau (bibliothèque M_*)
+  - règle : Cadran_Chrono => activer Option_Poussoirs_Chrono
+
+Changer de variante dans Blender (console Python) :
+  exec(bpy.data.texts['montre_outils.py'].as_string())
+  choose_variant('Slot_Cadran', 'Cadran_Squelette')
+Note Unity : recréer les matériaux M_* en shaders Unity (couleur, metallic, smoothness = 1 - roughness).
+
+Détails ajoutés (v3) :
+  - Fond ouvert : glace saphir, 6 vis à empreinte hexagonale, gravure circulaire, mouvement visible
+    (platine perlée, pont côtes de Genève, rubis sertis, vis bleuies).
+  - Nouvelles pièces animables (pivot au centre, rotation Z locale) :
+      Masse_Oscillante, Mouvement_Balancier_Arriere,
+      Squelette_Barillet, Squelette_Rochet, Squelette_Roue_Echappement, Squelette_Ancre (oscillation).
+  - Couronne : emblème hexagonal. Lunette graduée : triangle luminova à 12 h.
+  - Cadran alvéolé : clous hexagonaux à 2 niveaux + filet poli. Chrono : libellés MIN/SEC.
+  - Bracelets : doublure sous le textile, boucle à section rectangulaire + plaque emblème, passants nervurés.
+  - Matériaux procéduraux : brossage circulaire, poli micro-rayé, cadrans soleillés, céramique vernie,
+    perlage, côtes de Genève, grain caoutchouc, tissage carbone.
+    -> Pour Unity, ces textures procédurales doivent être "bakées" en images (normal / roughness / couleur).
+
+PERSONNALISATION v4 - rôles de matière (pour Unity : un rôle = une liste de slots à échanger ensemble)
+  Chaque objet porte une propriété personnalisée "roles" (ex. "0:boitier,1:poli") = index de slot : rôle.
+  boitier      carrure, fond, poussoirs, boucles, embouts       (titane, titane bleu, acier, gunmetal, PVD, céramique, carbone forgé, bronze, or)
+  poli         chanfreins, couronne, vis, arêtes                (acier poli, or rose, or jaune, PVD poli, bronze)
+  lunette      bague de lunette                                 (céramiques, carbone forgé, titane, bronze, or rose)
+  verre        glace + fond saphir                              (clair, fumé, bleuté)
+  accent       anneau, bague couronne, trotteuse, compteurs     (orange, rouge, jaune, vert, bleu, rose, violet, blanc, or)
+  cadran       fonds de cadran (+ anneau squelette)             (16 teintes dont aventurine, nacre, météorite)
+  rehaut / sous_cadran / impression / index / aiguilles / lume
+  bracelet / couture / doublure                                 (11 caoutchoucs, 5 tissus, 2 alcantara, 3 cuirs)
+  ponts / rouages / platine / gravure
+Préréglages : Pétrole, Nuit totale, Glacier, Bronze explorateur, Racing carbone, Prestige or rose, Aventurine, Météorite.
+Gravure personnalisée : texte libre (26 car.) au dos -> objet Fond_Gravure_Perso.
+Bibliothèque de matériaux protégée (fake user) pour ne pas être purgée à l'enregistrement.
+
+
+=== v5 — styles de bracelet & lunette 10 pans ===
+- Lunette_Facettee : 10 pans (propriété 'facettes' = 10 sur Lunette_Facettee_Bague).
+- STYLES DE BRACELET (panneau Bracelet) : Caoutchouc -> Bracelet_Caoutchouc ; Cuir & alcantara et Tissu technique -> Bracelet_Textile ;
+  Métal à chevrons -> Bracelet_Metal_Chevrons. La liste 'Couleur' ne propose que les matières du style choisi.
+- Unity : le style = activer UNE variante de Slot_Bracelet (SetActive) + appliquer la matière au rôle 'bracelet' ou 'bracelet_metal'.
+- Les formes (lunette, cadran, index, aiguilles) sont maintenant en tête de leur section.
+- Préréglages : Glacier et Prestige or rose utilisent le bracelet métal.
+
+
+=== v6 — SQUELETTE V2 (texte : montre_squelette_v2.py) ===
+- Platine ajourée, ponts en chevron + hexagone central (côtes + anglage poli), barillet denté avec ressort visible et couvercle ajouré,
+  rochet et roue de couronne colimaçonnés, cliquet, roue de centre, roue moyenne, roue de renvoi, minuterie, roue des heures,
+  mécanisme de remontoir (tige, pignon coulant, tirette, bascule), pierres serties dans des chatons, vis bleuies fendues.
+- Tourbillon volant (empty Squelette_Tourbillon) : cage à 3 bras en flèche, balancier à vis, spiral, roue d'échappement, ancre.
+- Animations (pilotes) : cage 1 tour/min, balancier 3 Hz, échappement pas à pas, ancre, roues lentes.
+  Unity : reproduire en script (rotation Z locale) — les pilotes Blender ne s'exportent pas en FBX.
+- Nouveaux rôles : tourbillon (cage), vis (toutes les vis du mouvement).
+
+
+=== v7 — STUDIO V2 (collection Studio) ===
+- Cyclorama lisse Studio_Cyclo : dégradé radial derrière la montre, sombre dans les reflets (contraste du métal).
+- Lumières : Softbox_Cle, Strip_Gauche / Strip_Droite (liserés sur les arêtes), Contre_Jour, Debouchage_Face.
+- Cartes de reflet invisibles à la caméra : Reflet_Plafond, Reflet_Gauche, Reflet_Droite, Reflet_Arriere.
+- Monde World_Studio (dégradé sombre) ; l'ancien éclairage est rangé dans Studio_Ancien (collection exclue).
+- Panneau Montre > Mise en scène : Ambiance (Bleu nuit, Noir intense, Gris perle, Sable chaud) et Cadrage (Héros 3/4, Face, Profil, Détail).
+- Caméra : Camera_Produit, profondeur de champ sur Mise_Au_Point (f/32). Rendu Cycles 256 échantillons + débruitage, AgX contraste moyen-élevé.
+

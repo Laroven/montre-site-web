@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+.env*
+!.env.example
+*.blend1
+04_PRODUIT_3D/source/*.blend
+playwright-report/
+test-results/
+.DS_Store
+
+# Fichiers régénérables par scripts/prepare_web_export.py (lourds)
+04_PRODUIT_3D/web/montre_raw.glb
+04_PRODUIT_3D/web/montre_web_travail.blend
